@@ -6,13 +6,15 @@ To write a program to predict the profit of a city using the linear regression m
 ## Equipments Required:
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebooK
+## ALGORITHM:
+1.Import the required library and read the dataframe. 2.Write a function compute Cost to generate the cost function. 3.Perform iterations of gradient steps with learning rate. 4.Plot the Cost function using Gradient Descent and generate the required graph.
 
 ## Program:
 ```
 /*
 Program to implement the linear regression using gradient descent.
 Developed by: S.HARISH
-RegisterNumber:  26018007(212225243001
+RegisterNumber:  212225243001
 
 import pandas as pd
 import numpy as np
@@ -75,7 +77,8 @@ print(f"Final bias (b): {b}")
 ```
 
 ## Output:
-![linear regression using gradient descent](sam.png)
+<img width="1048" height="500" alt="image" src="https://github.com/user-attachments/assets/b6cd3cef-fa6b-4238-afdd-f80a695a9844" />
+
 
 
 ## Result:
